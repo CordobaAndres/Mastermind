@@ -1,0 +1,17 @@
+LISTADO REQUISITOS
+
+Requisitos funcionales
+1. La aplicación genera una clave secreta de 4 colores distintos, elegidos al azar entre los 8 posibles.
+2. La clave debe conservarse entre peticiones mientras la partida no se gane/pierda.
+3. El jugador elige 4 colores con los 4 desplegables y pulsa "jugar".
+4. Solo ganas cuando aciertas los 4 colores de la clave secreata.
+5. Por cada jugada válida se calcula las posiciones correctas y los colores correctos.
+6. Se muestra el resultado de la jugada y el histórico de todas las jugadas con sus aciertos y posiciones.
+7. Se puede ver y ocultar la clave durante la partida.
+8. Se puede resetear la clave.
+9. Se puede consultar en porcentaje los colores utilizados hasta ese momento.
+10. El número máximo de intentos es 14.
+11. La partida termina cuando se acierta la clave o se agotan los intentos.
+12. Al terminar se muestra una pantalla final con el resultado (ganado o perdido)
+13. Desde la pantalla final se puede volver a jugar.
+14. En la presentación pone las normas del juego y un botón para empezar.
